@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SportClub</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<input class="r" type="radio" name="tela" id="t-login" checked>
+<input class="r" type="radio" name="tela" id="t-senha">
+<input class="r" type="radio" name="tela" id="t-inicio">
+<input class="r" type="radio" name="tela" id="t-modalidades">
+<input class="r" type="radio" name="tela" id="t-inscricoes">
+<input class="r" type="radio" name="tela" id="t-treinos">
+<input class="r" type="radio" name="tela" id="t-grupos">
+<input class="r" type="radio" name="tela" id="t-participacao">
+
+<div class="tela" id="inicio">
+  <div class="app">
+    <aside class="menu">
+      <div class="logo">SportClub<span>+</span></div>
+      <label class="ativo" for="t-inicio" onclick="ir('inicio')">Início</label><label class="" for="t-modalidades" onclick="ir('modalidades')">Modalidades</label><label class="" for="t-inscricoes" onclick="ir('inscricoes')">Minhas inscrições</label><label class="" for="t-treinos" onclick="ir('treinos')">Treinos</label><label class="" for="t-grupos" onclick="ir('grupos')">Grupos de treino</label><label class="" for="t-participacao" onclick="ir('participacao')">Participação</label><label class="sair" for="t-login" onclick="ir('login')">Sair</label>
+    </aside>
+    <div class="principal">
+      <div class="topo"><span>SportClub+ Escolar</span><span>2º DS · Noturno</span></div>
+      <div class="conteudo">
+        <h3>Início</h3>
+        <p class="sub">Veja o que está acontecendo no esporte da escola.</p>
+        <div class="faixa"><b>Interclasse com inscrições abertas</b><br>Iniciantes são bem-vindos em todas as modalidades.</div><div class="cards"><div class="card"><b>5</b><small>Modalidades abertas</small></div><div class="card"><b>2</b><small>Minhas inscrições</small></div><div class="card"><b>3</b><small>Treinos esta semana</small></div></div><div class="duas"><div class="painel"><h4>Próximos treinos</h4><table><tr><th>Modalidade</th><th>Dia</th><th>Horário</th><th>Professor</th></tr><tr><td>Vôlei</td><td>Terça</td><td>18h30</td><td>Prof. Exemplo</td></tr><tr><td>Futsal</td><td>Quarta</td><td>18h30</td><td>Prof. Exemplo</td></tr><tr><td>Basquete</td><td>Quinta</td><td>19h00</td><td>Prof. Exemplo</td></tr></table></div><div class="painel"><h4>Avisos</h4><ul><li>Traga roupa e tênis de treino.</li><li>Quem tem experiência pode ajudar os colegas nos grupos de treino.</li></ul><br><label class="btn" for="t-modalidades" onclick="ir('modalidades')">Ver modalidades</label></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="tela" id="modalidades">
+  <div class="app">
+    <aside class="menu">
+      <div class="logo">SportClub<span>+</span></div>
+      <label class="" for="t-inicio" onclick="ir('inicio')">Início</label><label class="ativo" for="t-modalidades" onclick="ir('modalidades')">Modalidades</label><label class="" for="t-inscricoes" onclick="ir('inscricoes')">Minhas inscrições</label><label class="" for="t-treinos" onclick="ir('treinos')">Treinos</label><label class="" for="t-grupos" onclick="ir('grupos')">Grupos de treino</label><label class="" for="t-participacao" onclick="ir('participacao')">Participação</label><label class="sair" for="t-login" onclick="ir('login')">Sair</label>
+    </aside>
+    <div class="principal">
+      <div class="topo"><span>SportClub+ Escolar</span><span>2º DS · Noturno</span></div>
+      <div class="conteudo">
+        <h3>Escolha uma modalidade</h3>
+        <p class="sub">Você não precisa ter experiência. Escolha seu nível e venha treinar.</p>
+        <div class="duas"><div class="modalidades"><div class="mod"><strong>Vôlei</strong><small>Terça · 18h30</small><span class="tag">Aceita iniciantes</span><br><label class="btn pequeno" for="t-modalidades" onclick="ir('modalidades')">Inscrever-se</label></div><div class="mod inscrito"><strong>Futsal</strong><small>Quarta · 18h30</small><span class="tag preto">Você está inscrito</span><br><label class="btn pequeno preto" for="t-inscricoes" onclick="ir('inscricoes')">Ver inscrição</label></div><div class="mod"><strong>Basquete</strong><small>Quinta · 19h00</small><span class="tag">Aceita iniciantes</span><br><label class="btn pequeno" for="t-modalidades" onclick="ir('modalidades')">Inscrever-se</label></div><div class="mod"><strong>Xadrez</strong><small>Sexta · 18h30</small><span class="tag">Aceita iniciantes</span><br><label class="btn pequeno" for="t-modalidades" onclick="ir('modalidades')">Inscrever-se</label></div></div><div class="painel"><h4>Sua inscrição</h4><label>Modalidade</label><select><option>Vôlei</option><option>Basquete</option><option>Xadrez</option></select><label>Seu nível</label><select><option>Estou começando</option><option>Já pratico</option><option>Tenho experiência</option></select><label>Quero também</label><select><option>Aprender com colegas</option><option>Ajudar colegas</option></select><div style="margin-top:18px"><label class="btn" for="t-inscricoes" onclick="ir('inscricoes')">Confirmar inscrição</label></div></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="tela" id="inscricoes">
+  <div class="app">
+    <aside class="menu">
+      <div class="logo">SportClub<span>+</span></div>
+      <label class="" for="t-inicio" onclick="ir('inicio')">Início</label><label class="" for="t-modalidades" onclick="ir('modalidades')">Modalidades</label><label class="ativo" for="t-inscricoes" onclick="ir('inscricoes')">Minhas inscrições</label><label class="" for="t-treinos" onclick="ir('treinos')">Treinos</label><label class="" for="t-grupos" onclick="ir('grupos')">Grupos de treino</label><label class="" for="t-participacao" onclick="ir('participacao')">Participação</label><label class="sair" for="t-login" onclick="ir('login')">Sair</label>
+    </aside>
+    <div class="principal">
+      <div class="topo"><span>SportClub+ Escolar</span><span>2º DS · Noturno</span></div>
+      <div class="conteudo">
+        <h3>Minhas inscrições</h3>
+        <p class="sub">As modalidades em que você está inscrito.</p>
+        <div class="painel"><table><tr><th>Modalidade</th><th>Dia</th><th>Seu nível</th><th>Situação</th></tr><tr><td>Futsal</td><td>Quarta · 18h30</td><td>Já pratico</td><td><span class="tag">Confirmada</span></td></tr><tr><td>Vôlei</td><td>Terça · 18h30</td><td>Estou começando</td><td><span class="tag preto">Aguardando professor</span></td></tr></table><br><label class="btn pequeno" for="t-modalidades" onclick="ir('modalidades')">Nova inscrição</label></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="tela" id="treinos">
+  <div class="app">
+    <aside class="menu">
+      <div class="logo">SportClub<span>+</span></div>
+      <label class="" for="t-inicio" onclick="ir('inicio')">Início</label><label class="" for="t-modalidades" onclick="ir('modalidades')">Modalidades</label><label class="" for="t-inscricoes" onclick="ir('inscricoes')">Minhas inscrições</label><label class="ativo" for="t-treinos" onclick="ir('treinos')">Treinos</label><label class="" for="t-grupos" onclick="ir('grupos')">Grupos de treino</label><label class="" for="t-participacao" onclick="ir('participacao')">Participação</label><label class="sair" for="t-login" onclick="ir('login')">Sair</label>
+    </aside>
+    <div class="principal">
+      <div class="topo"><span>SportClub+ Escolar</span><span>2º DS · Noturno</span></div>
+      <div class="conteudo">
+        <h3>Treinos</h3>
+        <p class="sub">Os treinos da semana e a sua presença.</p>
+        <div class="painel"><table><tr><th>Treino</th><th>Dia</th><th>Horário</th><th>Local</th><th>Professor</th><th>Presença</th></tr><tr><td>Vôlei</td><td>Terça</td><td>18h30</td><td>Quadra 1</td><td>Prof. Exemplo</td><td><span class="tag">Presente</span></td></tr><tr><td>Futsal</td><td>Quarta</td><td>18h30</td><td>Quadra 2</td><td>Prof. Exemplo</td><td><span class="tag preto">Pendente</span></td></tr><tr><td>Basquete</td><td>Quinta</td><td>19h00</td><td>Quadra 1</td><td>Prof. Exemplo</td><td><span class="tag preto">Pendente</span></td></tr></table></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="tela" id="grupos">
+  <div class="app">
+    <aside class="menu">
+      <div class="logo">SportClub<span>+</span></div>
+      <label class="" for="t-inicio" onclick="ir('inicio')">Início</label><label class="" for="t-modalidades" onclick="ir('modalidades')">Modalidades</label><label class="" for="t-inscricoes" onclick="ir('inscricoes')">Minhas inscrições</label><label class="" for="t-treinos" onclick="ir('treinos')">Treinos</label><label class="ativo" for="t-grupos" onclick="ir('grupos')">Grupos de treino</label><label class="" for="t-participacao" onclick="ir('participacao')">Participação</label><label class="sair" for="t-login" onclick="ir('login')">Sair</label>
+    </aside>
+    <div class="principal">
+      <div class="topo"><span>SportClub+ Escolar</span><span>2º DS · Noturno</span></div>
+      <div class="conteudo">
+        <h3>Grupos de treino</h3>
+        <p class="sub">Alunos com experiência ajudam os colegas, sempre com a orientação de um professor.</p>
+        <div class="modalidades"><div class="mod"><strong>Vôlei para iniciantes</strong><small>Prof. Exemplo · 8 vagas</small><span class="tag">Aprender</span><br><label class="btn pequeno" for="t-grupos" onclick="ir('grupos')">Entrar no grupo</label></div><div class="mod"><strong>Futsal: fundamentos</strong><small>Prof. Exemplo · 5 vagas</small><span class="tag">Aprender</span><br><label class="btn pequeno" for="t-grupos" onclick="ir('grupos')">Entrar no grupo</label></div><div class="mod"><strong>Basquete: arremesso</strong><small>Prof. Exemplo · 6 vagas</small><span class="tag">Ajudar</span><br><label class="btn pequeno preto" for="t-grupos" onclick="ir('grupos')">Quero ajudar</label></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="tela" id="participacao">
+  <div class="app">
+    <aside class="menu">
+      <div class="logo">SportClub<span>+</span></div>
+      <label class="" for="t-inicio" onclick="ir('inicio')">Início</label><label class="" for="t-modalidades" onclick="ir('modalidades')">Modalidades</label><label class="" for="t-inscricoes" onclick="ir('inscricoes')">Minhas inscrições</label><label class="" for="t-treinos" onclick="ir('treinos')">Treinos</label><label class="" for="t-grupos" onclick="ir('grupos')">Grupos de treino</label><label class="ativo" for="t-participacao" onclick="ir('participacao')">Participação</label><label class="sair" for="t-login" onclick="ir('login')">Sair</label>
+    </aside>
+    <div class="principal">
+      <div class="topo"><span>SportClub+ Escolar</span><span>2º DS · Noturno</span></div>
+      <div class="conteudo">
+        <h3>Participação</h3>
+        <p class="sub">Seu acompanhamento nos treinos.</p>
+        <div class="cards"><div class="card"><b>8</b><small>Presenças</small></div><div class="card"><b>1</b><small>Faltas</small></div><div class="card"><b>2</b><small>Modalidades</small></div></div><div class="painel"><h4>Histórico</h4><table><tr><th>Data</th><th>Treino</th><th>Situação</th></tr><tr><td>04/11</td><td>Futsal</td><td><span class="tag">Presente</span></td></tr><tr><td>05/11</td><td>Vôlei</td><td><span class="tag">Presente</span></td></tr><tr><td>11/11</td><td>Futsal</td><td><span class="tag preto">Faltou</span></td></tr></table></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="tela" id="login">
+  <div class="login">
+    <div class="lado">
+      <div class="logo">SportClub<span>+</span></div>
+      <h1>Aprender, praticar e evoluir juntos.</h1>
+      <p>Veja as modalidades da escola, inscreva-se nos treinos e participe do interclasse, com ou sem experiência.</p>
+    </div>
+    <div class="form"><div class="caixa">
+      <h2>Entrar</h2><p>Use seu e-mail escolar.</p>
+      <label>E-mail</label><input type="text" placeholder="nome@escola.com.br">
+      <label>Senha</label><input type="password" placeholder="Sua senha">
+      <label class="btn" for="t-inicio" onclick="ir('inicio')">Entrar</label><label class="esqueci" for="t-senha" onclick="ir('senha')">Esqueci minha senha</label>
+    </div></div>
+  </div>
+</div>
+<div class="tela" id="senha">
+  <div class="login">
+    <div class="lado">
+      <div class="logo">SportClub<span>+</span></div>
+      <h1>Sem problemas, vamos te ajudar.</h1>
+      <p>Informe seu e-mail escolar para receber o link de nova senha.</p>
+    </div>
+    <div class="form"><div class="caixa">
+      <h2>Recuperar senha</h2><p>Enviaremos um link para o seu e-mail.</p>
+      <label>E-mail</label><input type="text" placeholder="nome@escola.com.br">
+      <label class="btn" for="t-login" onclick="ir('login')">Enviar link</label><label class="esqueci" for="t-login" onclick="ir('login')">Voltar ao login</label>
+    </div></div>
+  </div>
+</div>
+
+<script>
+  function ir(nome) {
+    document.getElementById('t-' + nome).checked = true;
+    window.scrollTo(0, 0);
+  }
+</script>
+</body>
+</html>
